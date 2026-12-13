@@ -78,6 +78,17 @@ Implemented in `lib/engine`; every threshold lives in `lib/engine/config.ts`.
 - Speed bump: online card or in-app payments ≥ 100 lei, non-essential; Pay anyway needs a 2 s hold, then pays at once; off on payday. After "Not now", the sheet offers the Lock, Pillar III or leaving the money in the account. In-store taps get an instant feedback toast instead.
 - Lock: opens on the chosen day; early unlock after 24 h; emergency 300 lei once a month; turning Ritm off takes 24 h. At unlock the slider defaults to keeping 100% saved.
 
+## Who built it
+
+Ritm was built by team **Artificial Inflation**, four people, at the **Bank/Rupt** hackathon by Stripe x FoundersHive in November 2026.
+
+| | What they did |
+| --- | --- |
+| **Vlad-Mihai Moga**<br>[@MogaVlad](https://github.com/MogaVlad) | **Team lead.** Came up with the idea and gave the pitch. Built the savings goals, the switches for each feature, changing the Lock mid-month, the second month that recognises habits, and the purchase simulator and day jumps in the demo. |
+| **Cosmin Florin Venter**<br>[@Cosma06](https://github.com/Cosma06) | Built the core: the project setup, the rules engine, the demo data and clock, the "Ask Ritm" server and the end-to-end tests. |
+| **Mircea Horia**<br>[@imhoriam](https://github.com/imhoriam) | Built the Ritm screens: onboarding, Heads-up, Speed bump, Lock, the Pillar III explainer and the month summary. Gave the app its final look. |
+| **Iustin Loghin**<br>[@JustIn-side](https://github.com/JustIn-side) | Built the Atlas bank around it: home, accounts, transactions, payments, notifications, the first-visit guide and the "Ask Ritm" chat screen. |
+
 ## Disclaimer
 
 Atlas, Atlas Pensii, Ritm, Luca, the merchants and all data are fictional. This is a prototype, not a real banking product, and nothing in it is financial, tax or pension advice.

@@ -75,7 +75,7 @@ function WelcomeSheet({ onClose }: { onClose: () => void }) {
           <h3 id="welcome-map" className="text-sm font-medium text-atlas-muted">
             {t("bank.welcome.mapTitle")}
           </h3>
-          <ol className="relative mt-3">
+          <ol className="relative isolate mt-3">
             {/* The route: a dashed line through the stops, like a path on a map. */}
             <motion.span
               aria-hidden="true"
