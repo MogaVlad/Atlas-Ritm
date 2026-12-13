@@ -84,8 +84,8 @@ Ritm was built by team **Artificial Inflation**, four people, at the **Bank/Rupt
 
 | | What they did |
 | --- | --- |
-| **Vlad-Mihai Moga**<br>[@MogaVlad](https://github.com/MogaVlad) | **Team lead.** Came up with the idea and gave the pitch. Built the savings goals, the switches for each feature, changing the Lock mid-month, the second month that recognises habits, and the purchase simulator and day jumps in the demo. |
-| **Cosmin Florin Venter**<br>[@Cosma06](https://github.com/Cosma06) | Built the core: the project setup, the rules engine, the demo data and clock, the "Ask Ritm" server and the end-to-end tests. |
+| **Vlad-Mihai Moga**<br>[@MogaVlad](https://github.com/MogaVlad) | **Team lead.** Came up with the idea and gave the pitch. Built the savings goals, the switches for each feature, changing the Lock mid-month, the second month that recognises habits, and the purchase simulator and day jumps in the demo. Wrote most of the end-to-end tests. |
+| **Cosmin Florin Venter**<br>[@Cosma06](https://github.com/Cosma06) | Built the core: the project setup, the rules engine, the demo data and clock, the "Ask Ritm" server and the end-to-end test setup. |
 | **Mircea Horia**<br>[@imhoriam](https://github.com/imhoriam) | Built the Ritm screens: onboarding, Heads-up, Speed bump, Lock, the Pillar III explainer and the month summary. Gave the app its final look. |
 | **Iustin Loghin**<br>[@JustIn-side](https://github.com/JustIn-side) | Built the Atlas bank around it: home, accounts, transactions, payments, notifications, the first-visit guide and the "Ask Ritm" chat screen. |
 
