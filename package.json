@@ -2,7 +2,7 @@
   "name": "artificial-inflation-2026",
   "version": "0.1.0",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "GPL-3.0-only",
   "engines": {
     "node": ">=20.9.0 <25"
   },
