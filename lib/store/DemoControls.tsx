@@ -28,7 +28,7 @@ function readMode(): boolean {
 }
 
 const ARROW =
-  "flex size-9 min-[500px]:size-10 items-center justify-center rounded-full transition-colors hover:bg-white/15 disabled:opacity-35 disabled:hover:bg-transparent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring";
+  "flex size-9 max-[340px]:w-8 min-[500px]:size-10 items-center justify-center rounded-full transition-colors hover:bg-white/15 disabled:opacity-35 disabled:hover:bg-transparent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring";
 const DOCK_BUTTON =
   "flex min-h-10 items-center gap-2 rounded-xl px-3 font-medium transition-colors hover:bg-white/15 aria-pressed:bg-background aria-pressed:text-foreground aria-expanded:bg-background aria-expanded:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring";
 
@@ -36,8 +36,8 @@ const DOCK_BUTTON =
  * The demo clock. Visible in demo mode (?demo=1, remembered; ?demo=0 turns it off).
  * - Laptop: a vertical panel outside the phone, bottom right: the day with ‹ ›, jumps to days
  *   0/1/6/12/18/24/30, Reset demo and "Simulate a purchase" (its form opens above the panel).
- * - Phone: a small ‹ Day › pill in the empty middle of the top bar, so it never covers a Confirm
- *   button; tapping the day opens a panel with the jumps, Reset and the purchase form.
+ * - Phone: a small ‹ Day › pill in the top bar, right before the bell, so it never covers the logo,
+ *   "Back to Atlas" or a Confirm button; tapping the day opens a panel with the jumps, Reset and the purchase form.
  */
 export function DemoControls() {
   const t = useT();
@@ -96,7 +96,7 @@ export function DemoControls() {
   return (
     // On a laptop the column stacks bottom-up: the purchase form opens above the controls.
     // No transform on this wrapper: the phone panel is position: fixed, which a transform would break.
-    <div className="fixed top-2.5 left-[calc(50%-5.25rem)] z-50 flex flex-col gap-2 min-[500px]:top-auto min-[500px]:right-4 min-[500px]:bottom-4 min-[500px]:left-auto min-[500px]:w-64 min-[500px]:flex-col-reverse">
+    <div className="fixed top-2.5 right-[4.25rem] z-50 flex flex-col gap-2 min-[500px]:top-auto min-[500px]:right-4 min-[500px]:bottom-4 min-[500px]:w-64 min-[500px]:flex-col-reverse">
       <div
         role="group"
         aria-label={t("common.demo.title")}
