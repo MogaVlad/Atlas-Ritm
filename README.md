@@ -95,4 +95,6 @@ Atlas, Atlas Pensii, Ritm, Luca, the merchants and all data are fictional. This 
 
 ## License
 
-All rights reserved. The code is public to view, but it may not be copied, reused or redistributed without the team's written permission. See [LICENSE](LICENSE).
+[GNU General Public License v3.0](LICENSE). Packages used by this project keep their own licenses.
+
+Copyright (c) 2026 Vlad-Mihai Moga, Cosmin Florin Venter, Mircea Horia and Iustin Loghin (team Artificial Inflation).
